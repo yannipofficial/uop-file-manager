@@ -2,6 +2,7 @@ NPM version: 9.5.0
 
 NODE version: 18.15.0
 
+<img width="1191" height="765" alt="image" src="https://github.com/user-attachments/assets/cd622651-088d-4fa7-905a-758cc15c333e" />
 
 ## Installation
 
